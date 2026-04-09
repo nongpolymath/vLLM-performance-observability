@@ -1,0 +1,19 @@
+python3 benchmark_vllm.py
+
+Concurrency: 1 simultaneous requests
+Completed: 1/1
+Avg latency: 901ms | P99: 901ms
+Aggregate throughput: 35.5 tok/s
+Wall time for all requests: 0.90s
+
+Concurrency: 3 simultaneous requests
+Completed: 3/3
+Avg latency: 688ms | P99: 689ms
+Aggregate throughput: 139.0 tok/s
+Wall time for all requests: 0.69s
+
+Concurrency: 5 simultaneous requests
+Completed: 5/5
+Avg latency: 771ms | P99: 774ms
+Aggregate throughput: 206.3 tok/s
+Wall time for all requests: 0.78s
